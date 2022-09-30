@@ -11,8 +11,8 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-- has_many photos
-- has many likes
+- has_many `photos`
+- has many `likes`
 
 ## photos
 | column name        | data type | details                        |
@@ -25,7 +25,7 @@
 
 - `photographer_id` references `users`
 - index on `photographer_id'
-- `belongs_to photographer`
+- belongs_to `photographer`
 
 ## likes/favorites
 | column name        | data type | details                        |
@@ -37,11 +37,11 @@
 | `updated_at`       | datetime  | not null                       |
 
 - `liker_id` references `users`
-- index on `liker_id'
-- `belongs_to liker`
+- index on `liker_id`
+- belongs_to `liker`
 
 - `photo_id` references `photos`
-- index on `photo_id'
-- `belongs_to photo`
+- index on `photo_id`
+- belongs_to `photo`
 
 
