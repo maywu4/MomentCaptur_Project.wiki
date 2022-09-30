@@ -19,7 +19,7 @@
 | :-----------       | :-------: | :----------------------------- |
 | `id`               |  integer  | not null, primary key          |
 | `photographer_id`  |  integer  | not null, indexed, foreign key |
-| `caption'          |  text     |                                |
+| `caption`          |  text     |                                |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 
