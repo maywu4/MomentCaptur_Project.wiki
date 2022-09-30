@@ -2,5 +2,5 @@ Welcome to the Fullstack_Project wiki!
 
 ## Project Design Documents 
 
-+ [MVP List]
++ [MVP List](mvp-list)
 + [Schema]
