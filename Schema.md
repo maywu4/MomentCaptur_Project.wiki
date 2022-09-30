@@ -14,7 +14,7 @@
 - has_many photos
 - has many likes
 
-##photos
+## photos
 | column name        | data type | details                        |
 | :-----------       | :-------: | :----------------------------- |
 | `id`               |  integer  | not null, primary key          |
@@ -26,7 +26,7 @@
 - index on `photographer_id'
 - `belongs_to photographer`
 
-##likes/favorites
+## likes/favorites
 | column name        | data type | details                        |
 | :-----------       | :-------: | :----------------------------- |
 | `id`               |  integer  | not null, primary key          |
