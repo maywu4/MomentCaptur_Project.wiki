@@ -1,6 +1,6 @@
 Welcome to the Fullstack_Project wiki!
 
-##Project Design Documents: 
+## Project Design Documents 
 
--[MVP List]
--[Schema]
++ [MVP List]
++ [Schema]
