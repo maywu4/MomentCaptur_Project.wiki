@@ -24,8 +24,8 @@
 | `updated_at`       | datetime  | not null                       |
 
 - `photographer_id` references `users`
-- index on `photographer_id'
-- belongs_to `photographer`
+- index on `photographer_id`
+- belongs_to `user`
 
 ## likes/favorites
 | column name        | data type | details                        |
