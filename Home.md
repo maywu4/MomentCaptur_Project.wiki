@@ -4,5 +4,4 @@ Welcome to the Fullstack_Project wiki!
 
 + [MVP List](mvp-list)
 + [Schema](schema)
-+ [Sample State](sample state)
-+ [Sample State](sample state)
++ [Sample State](Sample State)
