@@ -31,7 +31,7 @@
          id: 1, 
          photoId: 1,
          commentorId: 1,
-         body:'Sky's on fire'
+         body:"Sky's on fire"
          },
             },
     photoLikes: {
