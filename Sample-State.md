@@ -46,8 +46,7 @@
      currentUser: 1,
   },
   errors: {
-     userErrors: [],
-     sessionErrors: [],
+     sessionErrors: ['invalid username', 'invalid password','sign-in to comment'],
   },
 }
 
