@@ -12,6 +12,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 - has_many `photos`
+- has_many `comments`
 - has many `likes`
 
 ## photos
@@ -26,6 +27,26 @@
 - `photographer_id` references `users`
 - index on `photographer_id`
 - belongs_to `user`
+
+
+## comments
+| column name        | data type | details                        |
+| :-----------       | :-------: | :----------------------------- |
+| `id`               |  integer  | not null, primary key          |
+| `photo_id`         |  integer  | not null, indexed, foreign key |
+| `commentor_id`     |  integer  | not null, indexed, foreign key |
+| `body`             |  text     |                                |
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
+
+- `commentor_id` references `users`
+- index on `commentor_id`
+- belongs_to `user`
+
+- `photo_id` references `photos`
+- index on `photo_id`
+- belongs_to `photo`
+
 
 ## likes/favorites
 | column name        | data type | details                        |
