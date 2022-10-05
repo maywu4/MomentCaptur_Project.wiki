@@ -10,6 +10,10 @@
    - ```PhotoIndex```
       - ```PhotoIndexItem```
 
+- ```/explore```
+   - ```PhotoIndex```
+      - ```PhotoIndexItem```
+
 - ```/photos/username```
    - ```ProfileComponent```
    - ```PhotoIndex```
