@@ -22,5 +22,5 @@
    - ```PhotoShow```
 
 - ```/photos/username/favorites```
-   - ```LikesShow```
+   - ```LikeShow```
 
