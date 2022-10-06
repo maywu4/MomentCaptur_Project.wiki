@@ -1,6 +1,6 @@
 # Database Schema
 
-## users
+## `users`
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
@@ -15,7 +15,7 @@
 - has_many `comments`
 - has many `likes`
 
-## photos
+## `photos`
 | column name        | data type | details                        |
 | :-----------       | :-------: | :----------------------------- |
 | `id`               |  integer  | not null, primary key          |
@@ -29,7 +29,7 @@
 - belongs_to `user`
 
 
-## comments
+## `comments`
 | column name        | data type | details                        |
 | :-----------       | :-------: | :----------------------------- |
 | `id`               |  integer  | not null, primary key          |
@@ -48,7 +48,7 @@
 - belongs_to `photo`
 
 
-## likes/favorites
+## `likes/favorites`
 | column name        | data type | details                        |
 | :-----------       | :-------: | :----------------------------- |
 | `id`               |  integer  | not null, primary key          |
