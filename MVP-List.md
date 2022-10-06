@@ -1,4 +1,8 @@
-# This project is a Flickr clone, it is a media site where users can post, like, share pictures.
+#MVP List
+
+***
+
+## MomentCaptur is a Flickr clone, it is a media site where users can post, like, share pictures.
 
 ## 1. Hosting on Heroku (10/7/2022)
 
