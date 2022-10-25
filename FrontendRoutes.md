@@ -7,24 +7,22 @@
    - ```SessionForm```
 
 - ```/```
-   - ```PhotoIndex```
-      - ```PhotoIndexItem```
+   - ```PostsIndex```
+      - ```PostIndexItem```
+   - ```PostUploadForm```
 
 - ```/explore```
-   - ```PhotoIndex```
-      - ```PhotoIndexItem```
+   - ```PostIndex```
+      - ```PostIndexItem```
 
-- ```/photos/username```
+- ```/users/userId```
    - ```ProfileComponent```
-   - ```PhotoIndex```
-      - ```PhotoIndexItem```
+   - ```PostIndex```
+      - ```PostIndexItem```
+   
+- ```/posts/:postId```
+   - ```PostShow```
 
-- ```/cameraroll```
-   - ```PhotoUploadForm```
-
-- ```/photos/username/:photoId```
-   - ```PhotoShow```
-
-- ```/photos/username/favorites```
+- ```/posts/userId/favorites```
    - ```LikeShow```
 
