@@ -12,12 +12,12 @@
    - ```POST /api/session``` - log in
    - ```DELETE /api/session``` - log out
 
-```photos```
-   - ```GET /api/photos``` - returns relevant photos
-   - ```GET /api/photos/:id``` - returns photo
-   - ```POST /api/photos``` - uploads/post a photo
-   - ```PATCH /api/photos/:id``` - edit photo caption
-   - ```DELETE /api/photos/:id``` - remove a photo
+```posts```
+   - ```GET /api/posts``` - returns posts
+   - ```GET /api/posts/:id``` - returns post
+   - ```POST /api/posts``` - uploads/post a post
+   - ```PATCH /api/posts/:id``` - edit post title or description
+   - ```DELETE /api/posts/:id``` - remove a post
 
 ```comments```
    - ```GET /api/comments``` - shows comments
